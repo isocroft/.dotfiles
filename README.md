@@ -10,7 +10,7 @@ The old Xorg/i3 configs are kept as a frozen backup in [.dotfiles-i3](https://gi
 
 ## Layout
 
-- `config/` — everything that lands in `~/.config`: nvim, tmux, wezterm, yazi, opencode, hop, starship, auto-cpufreq, and `mango/local.conf` (this machine's displays, read last by mangifera's mango config)
+- `config/` — everything that lands in `~/.config`: nvim, tmux, wezterm, kitty, yazi, opencode, hop, starship, auto-cpufreq, and `mango/local.conf` (this machine's displays, read last by mangifera's mango config)
 - `home/` — everything that lands directly in `$HOME`: `.bashrc`, `.bash_aliases`, `.gitconfig`
 
 ## Requirements
