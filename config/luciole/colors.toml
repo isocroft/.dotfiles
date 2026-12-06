@@ -1,0 +1,70 @@
+	# Automatic
+    [colors]
+    primary = "#0a84ff"
+    on_primary = "#ffffff"
+    primary_container = "#14457d"      # derived: Mangifera unfocused selection (40% accent over base)
+    on_primary_container = "#c0caf5"
+
+    secondary = "#a9b1d6"
+    on_secondary = "#15161e"
+    secondary_container = "#2e303f"    # derived: Mangifera hoverColor over base
+    on_secondary_container = "#c0caf5"
+
+    tertiary = "#ff7518"               # Mangifera mango accent (launcher / tmux)
+    on_tertiary = "#15161e"
+    tertiary_container = "#5c2b0c"     # derived: darkened mango accent container
+    on_tertiary_container = "#ffdcc4"  # derived: light text on tertiary_container
+
+    error = "#f7768e"
+    on_error = "#15161e"
+    error_container = "#592635"        # derived: darkened danger container
+    on_error_container = "#ffd9e0"     # derived: light text on error_container
+
+    surface = "#15161e"
+    surface_container_low = "#1a1b26"
+    surface_container = "#1f2335"
+    surface_container_high = "#2e303f"     # derived: Mangifera hoverColor over base
+    surface_container_highest = "#383d56"  # derived: step below divider (#414868)
+    on_surface = "#c0caf5"
+    on_surface_variant = "#a9b1d6"
+
+    outline_variant = "#414868"
+    hover = "#2e303f"                  # subtle hover; swap to "#0a84ff" or "#ff7518" for a bold hover
+    on_hover = "#ffffff"
+    shadow = "#000000"
+    scrim = "#000000"
+
+    # Dark
+    [dark]
+    primary = "#0a84ff"
+    on_primary = "#ffffff"
+    primary_container = "#14457d"
+    on_primary_container = "#c0caf5"
+
+    secondary = "#a9b1d6"
+    on_secondary = "#15161e"
+    secondary_container = "#2e303f"
+    on_secondary_container = "#c0caf5"
+
+    tertiary = "#ff7518"
+    on_tertiary = "#15161e"
+    tertiary_container = "#5c2b0c"
+    on_tertiary_container = "#ffdcc4"
+
+    error = "#f7768e"
+    on_error = "#15161e"
+    error_container = "#592635"
+    on_error_container = "#ffd9e0"
+
+    surface = "#15161e"
+    surface_container_low = "#1a1b26"
+    surface_container = "#1f2335"
+    surface_container_high = "#2e303f"
+    surface_container_highest = "#383d56"
+    on_surface = "#c0caf5"
+    on_surface_variant = "#a9b1d6"
+
+    outline_variant = "#414868"
+    hover = "#2e303f"
+    on_hover = "#ffffff"
+    shadow = "#000000"
